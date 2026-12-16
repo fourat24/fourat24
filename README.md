@@ -18,6 +18,7 @@ I build **reliable data pipelines**, **explainable machine-learning models** and
 |---|---|---|
 | [churn-segmentation-prepaid](https://github.com/fourat24/churn-segmentation-prepaid) | Churn prediction & behavioural segmentation, reproducible pipeline with data-quality checks and tests | Python, DuckDB, LightGBM, SHAP, K-Means, MLflow, pytest |
 | [NeuroSlice](https://github.com/fourat24/NeuroSlice) (team project) | Event-driven AIOps platform: simulation, ingestion, real-time inference, MLOps, agents, dashboard | Kafka, Redis Streams, ONNX, MLflow, LangChain, Docker Compose |
+| [RouteRAG](https://github.com/fourat24/RouteRAG) | Agentic RAG that routes each question to the right Qdrant knowledge base (vector + LLM routing), with a web-search fallback agent | LangChain, LangGraph, Agno, Qdrant, Gemini, Streamlit |
 
 ## 🛠️ Tech stack
 
