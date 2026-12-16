@@ -17,7 +17,7 @@ I build **reliable data pipelines**, **explainable machine-learning models** and
 | Project | What it shows | Stack |
 |---|---|---|
 | [churn-segmentation-prepaid](https://github.com/fourat24/churn-segmentation-prepaid) | Churn prediction & behavioural segmentation, reproducible pipeline with data-quality checks and tests | Python, DuckDB, LightGBM, SHAP, K-Means, MLflow, pytest |
-| [NeuroSlice (team repository)](https://github.com/rayen-sebai-1/ESPRIT-PI-4DATA-2526-Smart-Slice-5G-6G) | Event-driven AIOps platform: simulation, ingestion, real-time inference, MLOps, agents, dashboard | Kafka, Redis Streams, ONNX, MLflow, LangChain, Docker Compose |
+| [NeuroSlice](https://github.com/fourat24/NeuroSlice) (team project) | Event-driven AIOps platform: simulation, ingestion, real-time inference, MLOps, agents, dashboard | Kafka, Redis Streams, ONNX, MLflow, LangChain, Docker Compose |
 
 ## 🛠️ Tech stack
 
@@ -29,4 +29,4 @@ I build **reliable data pipelines**, **explainable machine-learning models** and
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/fourat-hamdi/) · fourathamdi22@gmail.com
+[LinkedIn](https://www.linkedin.com/in/fourat-hamdi-7bbb663b4/) · fourathamdi22@gmail.com
