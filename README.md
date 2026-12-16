@@ -29,4 +29,4 @@ I build **reliable data pipelines**, **explainable machine-learning models** and
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/fourat-hamdi-7bbb663b4/) · fourathamdi22@gmail.com
+[LinkedIn](https://www.linkedin.com/in/fourat-hamdi/) · fourathamdi22@gmail.com
